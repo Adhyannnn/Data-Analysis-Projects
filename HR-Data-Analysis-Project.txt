@@ -1,0 +1,17 @@
+HR-Data-Analysis-Project/
+│
+├── data/
+│   ├── large_hr_dataset.csv         # Raw dataset
+│   └── Cleaned HR.csv               # Cleaned dataset
+│
+├── notebooks/
+│   └── Cleaning.ipynb               # Jupyter notebook for data cleaning
+│
+├── sql/
+│   └── SQL Analysis.sql             # SQL queries for analysis
+│
+├── dashboard/
+│   └── HR Analysis.pbix             # Power BI dashboard file
+│
+├── README.md                        # Project overview and documentation
+└── 
